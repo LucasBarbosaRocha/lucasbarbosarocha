@@ -2,7 +2,7 @@
 
 Desenvolvedor backend sênior, com foco em Java, microsserviços e integrações (Spring Boot, Quarkus, AWS e Kafka). Doutor em Ciência da Computação pela UFMS, com pesquisa em algoritmos, grafos e bioinformática.
 
-Portfólio: [lucasbarbosarocha.github.io](https://lucasbarbosarocha.github.io/) · Blog: [Capybara Informs](https://lucasbarbosarocha.github.io/blog)
+Portfólio: [lucasbarbosarocha.github.io](https://lucasbarbosarocha.github.io/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/lucas-lb-rocha/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lucas.lb.rocha)
