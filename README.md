@@ -1,8 +1,41 @@
 ## Lucas B. C. Rocha 
 
+Desenvolvedor backend sênior, com foco em Java, microsserviços e integrações (Spring Boot, Quarkus, AWS e Kafka). Doutor em Ciência da Computação pela UFMS, com pesquisa em algoritmos, grafos e bioinformática.
+
+Portfólio: [lucasbarbosarocha.github.io](https://lucasbarbosarocha.github.io/) · Blog: [Capybara Informs](https://lucasbarbosarocha.github.io/blog)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/lucas-lb-rocha/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lucas.lb.rocha)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucas.lb.rocha@gmail.com)
+
+<br/>
+
+### Projetos de pesquisa
+
+| Repositório | Sobre |
+|---|---|
+| [PMSB](https://github.com/LucasBarbosaRocha/PMSB) | Doutorado: mapeamento de sequências em grafos de De Bruijn (C++) |
+| [SSP](https://github.com/LucasBarbosaRocha/SSP) | Mestrado: problema das subcadeias específicas (C++) |
+| [PyKmClust](https://github.com/LucasBarbosaRocha/PyKmClust) | Agrupamento de sequências de DNA com k-means (Python) |
+| [PyMeShClust](https://github.com/LucasBarbosaRocha/PyMeShClust) | Agrupamento de sequências de DNA com mean shift (Python) |
+| [Paralelos](https://github.com/LucasBarbosaRocha/Paralelos) | Multiplicação de matrizes com o algoritmo de Fox (C) |
+
+[Todos os repositórios de pesquisa](https://github.com/LucasBarbosaRocha?tab=repositories&q=topic%3Aresearch)
+
+### Estudos de backend
+
+Projetos feitos para praticar tecnologias, a maioria acompanhando cursos.
+
+| Repositório | Sobre |
+|---|---|
+| [hexagonal](https://github.com/LucasBarbosaRocha/hexagonal) | Estrutura de projeto com Arquitetura Hexagonal e Spring Boot (Java) |
+| [apache-kafka](https://github.com/LucasBarbosaRocha/apache-kafka) | Produtores e consumidores com Spring Boot (Java) |
+| [Quarkus-social](https://github.com/LucasBarbosaRocha/Quarkus-social) | API de usuários e posts com Quarkus (Java) |
+| [parking](https://github.com/LucasBarbosaRocha/parking) | API de estacionamento com Spring Boot (Java) |
+| [dev-book-api](https://github.com/LucasBarbosaRocha/dev-book-api) | API de rede social (Go) |
+| [dev-book-application-web](https://github.com/LucasBarbosaRocha/dev-book-application-web) | Aplicação web que consome a dev-book-api (Go) |
+
+[Todos os estudos de backend](https://github.com/LucasBarbosaRocha?tab=repositories&q=topic%3Abackend-study)
 
 <br/>
 
@@ -13,16 +46,12 @@
     <img align="center" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
     <img align="center" alt="C++" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
     <img align="center" alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-    <img align="center" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-    <img align="center" alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logoColor=white" />
-    <img align="center" alt="Oracle" src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logoColor=white" />
     <img align="center" alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
     <img align="center" alt="Apache Kafka" src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
     <img align="center" alt="Maven" src="https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
     <img align="center" alt="Gradle" src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" />
     <img align="center" alt="Spring" src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
     <img align="center" alt="Quarkus" src="https://img.shields.io/badge/Quarkus-4695EB?style=for-the-badge&logo=quarkus&logoColor=white" />
-    <img align="center" alt="AWS" src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logoColor=white" />
 </div>
 
 <br/>
