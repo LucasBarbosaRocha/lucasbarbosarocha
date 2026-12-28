@@ -10,35 +10,6 @@ Portfólio: [lucasbarbosarocha.github.io](https://lucasbarbosarocha.github.io/) 
 
 <br/>
 
-### Projetos de pesquisa
-
-| Repositório | Sobre |
-|---|---|
-| [PMSB](https://github.com/LucasBarbosaRocha/PMSB) | Doutorado: mapeamento de sequências em grafos de De Bruijn (C++) |
-| [SSP](https://github.com/LucasBarbosaRocha/SSP) | Mestrado: problema das subcadeias específicas (C++) |
-| [PyKmClust](https://github.com/LucasBarbosaRocha/PyKmClust) | Agrupamento de sequências de DNA com k-means (Python) |
-| [PyMeShClust](https://github.com/LucasBarbosaRocha/PyMeShClust) | Agrupamento de sequências de DNA com mean shift (Python) |
-| [Paralelos](https://github.com/LucasBarbosaRocha/Paralelos) | Multiplicação de matrizes com o algoritmo de Fox (C) |
-
-[Todos os repositórios de pesquisa](https://github.com/LucasBarbosaRocha?tab=repositories&q=topic%3Aresearch)
-
-### Estudos de backend
-
-Projetos feitos para praticar tecnologias, a maioria acompanhando cursos.
-
-| Repositório | Sobre |
-|---|---|
-| [hexagonal](https://github.com/LucasBarbosaRocha/hexagonal) | Estrutura de projeto com Arquitetura Hexagonal e Spring Boot (Java) |
-| [apache-kafka](https://github.com/LucasBarbosaRocha/apache-kafka) | Produtores e consumidores com Spring Boot (Java) |
-| [Quarkus-social](https://github.com/LucasBarbosaRocha/Quarkus-social) | API de usuários e posts com Quarkus (Java) |
-| [parking](https://github.com/LucasBarbosaRocha/parking) | API de estacionamento com Spring Boot (Java) |
-| [dev-book-api](https://github.com/LucasBarbosaRocha/dev-book-api) | API de rede social (Go) |
-| [dev-book-application-web](https://github.com/LucasBarbosaRocha/dev-book-application-web) | Aplicação web que consome a dev-book-api (Go) |
-
-[Todos os estudos de backend](https://github.com/LucasBarbosaRocha?tab=repositories&q=topic%3Abackend-study)
-
-<br/>
-
 ### Tecnologias
 
 <div>
@@ -107,6 +78,35 @@ Mestrado e Doutorado em Ciência da Computação (UFMS), com algoritmos para pro
     <a href="https://lucasbarbosarocha.github.io/PyKmClust/?lang=pt"><img align="center" alt="Simulador PyKmClust" src="https://img.shields.io/badge/PyKmClust_%C2%B7_k--means-2F5D46?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjQiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxNCIgcng9IjIiLz48cGF0aCBkPSJNOCAyMWg4Ii8%2BPC9nPjxnIGZpbGw9IndoaXRlIj48cGF0aCBkPSJNMTAgOC41djUuNWw1LTIuNzV6Ii8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=white" /></a>
     <a href="https://lucasbarbosarocha.github.io/PyMeShClust/?lang=pt"><img align="center" alt="Simulador PyMeShClust" src="https://img.shields.io/badge/PyMeShClust_%C2%B7_Mean_Shift-2F5D46?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjQiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxNCIgcng9IjIiLz48cGF0aCBkPSJNOCAyMWg4Ii8%2BPC9nPjxnIGZpbGw9IndoaXRlIj48cGF0aCBkPSJNMTAgOC41djUuNWw1LTIuNzV6Ii8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=white" /></a>
 </div>
+
+<br/>
+
+### Projetos de pesquisa
+
+| Repositório | Sobre |
+|---|---|
+| [PMSB](https://github.com/LucasBarbosaRocha/PMSB) | Doutorado: mapeamento de sequências em grafos de De Bruijn (C++) |
+| [SSP](https://github.com/LucasBarbosaRocha/SSP) | Mestrado: problema das subcadeias específicas (C++) |
+| [PyKmClust](https://github.com/LucasBarbosaRocha/PyKmClust) | Agrupamento de sequências de DNA com k-means (Python) |
+| [PyMeShClust](https://github.com/LucasBarbosaRocha/PyMeShClust) | Agrupamento de sequências de DNA com mean shift (Python) |
+| [Paralelos](https://github.com/LucasBarbosaRocha/Paralelos) | Multiplicação de matrizes com o algoritmo de Fox (C) |
+
+[Todos os repositórios de pesquisa](https://github.com/LucasBarbosaRocha?tab=repositories&q=topic%3Aresearch)
+
+### Estudos
+
+Projetos feitos para praticar tecnologias, a maioria acompanhando cursos.
+
+| Repositório | Sobre |
+|---|---|
+| [hexagonal](https://github.com/LucasBarbosaRocha/hexagonal) | Estrutura de projeto com Arquitetura Hexagonal e Spring Boot (Java) |
+| [apache-kafka](https://github.com/LucasBarbosaRocha/apache-kafka) | Produtores e consumidores com Spring Boot (Java) |
+| [Quarkus-social](https://github.com/LucasBarbosaRocha/Quarkus-social) | API de usuários e posts com Quarkus (Java) |
+| [parking](https://github.com/LucasBarbosaRocha/parking) | API de estacionamento com Spring Boot (Java) |
+| [dev-book-api](https://github.com/LucasBarbosaRocha/dev-book-api) | API de rede social (Go) |
+| [dev-book-application-web](https://github.com/LucasBarbosaRocha/dev-book-application-web) | Aplicação web que consome a dev-book-api (Go) |
+
+[Todos os estudos de backend](https://github.com/LucasBarbosaRocha?tab=repositories&q=topic%3Abackend-study)
 
 <br/>
 
