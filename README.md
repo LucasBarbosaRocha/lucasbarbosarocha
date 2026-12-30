@@ -1,4 +1,4 @@
-## Lucas B. C. Rocha 
+## Lucas Barbosa Carinhanha Rocha
 
 Desenvolvedor backend sênior, com foco em Java, microsserviços e integrações (Spring Boot, Quarkus, AWS e Kafka). Doutor em Ciência da Computação pela UFMS, com pesquisa em algoritmos, grafos e bioinformática.
 
